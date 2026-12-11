@@ -18,7 +18,8 @@ This project enables data analysts and stakeholders to:
 - Clean and standardize text, numerical, and date fields to ensure analytical readiness.
 - Track total purchase amounts (`PurchaseAmount`) and their distribution across product categories (`ProductCategory`) and gender (`Gender`).
 - Analyze age distributions (`Age` / `AgeClean`) and customer ratings (`Rating`) through clear visualizations.
-
+- 
+<a id="-data-structure--quality"></a>
 ## 🏗️ Data Structure & Quality
 The analysis is built on a raw customer dataset loaded from `customer_data.csv` with an initial shape of **2,150 rows × 11 columns**, refined after preprocessing to **2,100 rows × 10 columns**:
 
@@ -34,6 +35,7 @@ Data Components & Fields:
 - `Rating`: Customer rating (on a scale from 1 to 5).
 - Dropped Columns: The completely empty `Unnamed` column and a duplicate gender column at the end of the table.
 
+<a id="-data-cleaning--standardization"></a>
 ## 🖥️ Data Cleaning & Standardization
 A structured workflow in Jupyter Notebook to transform raw records into reliable analytical data:
 
@@ -43,6 +45,7 @@ Key Processing Stages:
 3. **Age Cleaning (`Age` -> `AgeClean`)**: Retained ages within the valid range of **15 to 95**, converted out-of-range values (such as `-1.0` and `200.0`) to `NaN`, created the `AgeClean` column, and imputed missing values using the median (**55.0**).
 4. **Standardizing Gender, Dates, Categories & Ratings**: Converted `Gender` to lowercase, standardized `m` and `f` to `male` and `female`, and filled missing values with `Unknown`; parsed `PurchaseDate` using `pd.to_datetime(..., dayfirst=True, errors='coerce')`; imputed missing `ProductCategory` values with `Unknown`; and filled missing `PurchaseAmount` and `Rating` entries with their respective medians.
 
+<a id="-exploratory-data-analysis--eda-"></a>
 ## 📈 Exploratory Data Analysis (EDA)
 Visual outputs consolidate the primary indicators into clear, readable charts:
 
@@ -67,8 +70,8 @@ This section examines purchasing behavior (`PurchaseAmount`) over time by aggreg
 ![Sum purchase by day](https://github.com/RawanAlali/Customer-Purchases-Data-Analysis/blob/main/Images/Chart-1-05.jpg?raw=true)
 
 This line chart tracks cumulative purchase amounts across days **1 through 31** of the month, showing noticeable fluctuations throughout the monthly cycle:
-* **Daily Peaks:** Spending surges early and mid-month, peaking around **Day 6** (exceeding **39,000**), followed by strong spikes on **Day 8** (~**38,300**), **Day 17** (~**38,500**).
-* **Daily Lows:** Totals drop noticeably around **Day 15** (~**25,800**),  reaching the lowest point on **Day 31** (~**21,800**)—which is partly explained by the fact that not all months include a 31st day.
+* **Daily Peaks:** Spending surges early and mid-month, peaking around **Day 6** (exceeding **39,000**), followed by strong spikes on **Day 8** (**38,300**), **Day 17** (**38,500**).
+* **Daily Lows:** Totals drop noticeably around **Day 15** (**25,800**),  reaching the lowest point on **Day 31** (**21,800**)—which is partly explained by the fact that not all months include a 31st day.
 
 #### 2. Total Purchase Amount by Month (`Sum purchase by Month`)
 ![Sum purchase by Month](https://github.com/RawanAlali/Customer-Purchases-Data-Analysis/blob/main/Images/Chart-1-06.jpg?raw=true)
