@@ -62,6 +62,9 @@ Key Findings:
 - **Record Counts by Gender**: Post-cleaning, the dataset comprises **942** records for `male`, **891** for `female`, and **267** for `Unknown` (totaling **2,100** records).
 - **Product Categories**: Identified categories include `Books`, `Toys`, `Clothing`, `Home`, and `Electronics`, alongside `Unknown` for unspecified records.
 - **Customer Ratings**: After median imputation, `Rating` values range between **1.0** and **5.0**.
+  
+  ![Sum purchase by category](https://github.com/RawanAlali/Customer-Purchases-Data-Analysis/blob/main/Images/Chart-1-01.jpg?raw=true)
+
 
 ## 📅 PurchaseAmount & Date Analysis
 This section examines purchasing behavior (`PurchaseAmount`) over time by aggregating total sales across the **day of the month (`Day`)** and the **month of the year (`Month`)**, helping identify high-activity periods and seasonal dips.
