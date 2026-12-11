@@ -4,7 +4,7 @@ A comprehensive analytical solution using **Python** to explore customer data, c
 
 ## 📌 Table of Contents
 - [Overview](#-overview)
-- [Data Structure & Quality](#-data-structure--quality)
+- [Data Structure & Quality](#-data-structure---quality)
 - [Data Cleaning & Standardization](#-data-cleaning--standardization)
 - [Exploratory Data Analysis (EDA)](#-exploratory-data-analysis--eda-)
 - [Category & Gender Analysis](#-category--gender-analysis)
@@ -64,14 +64,14 @@ Key Findings:
 This section examines purchasing behavior (`PurchaseAmount`) over time by aggregating total sales across the **day of the month (`Day`)** and the **month of the year (`Month`)**, helping identify high-activity periods and seasonal dips.
 
 #### 1. Total Purchase Amount by Day (`Sum purchase by day`)
-![Sum purchase by day](images/Chart-1-05.jpg)
+![Sum purchase by day](https://github.com/RawanAlali/Customer-Purchases-Data-Analysis/blob/main/Images/Chart-1-05.jpg?raw=true)
 
 This line chart tracks cumulative purchase amounts across days **1 through 31** of the month, showing noticeable fluctuations throughout the monthly cycle:
 * **Daily Peaks:** Spending surges early and mid-month, peaking around **Day 6** (exceeding **39,000**), followed by strong spikes on **Day 8** (~**38,300**), **Day 17** (~**38,500**).
 * **Daily Lows:** Totals drop noticeably around **Day 15** (~**25,800**),  reaching the lowest point on **Day 31** (~**21,800**)—which is partly explained by the fact that not all months include a 31st day.
 
 #### 2. Total Purchase Amount by Month (`Sum purchase by Month`)
-![Sum purchase by Month](images/Chart-1-06.jpg)
+![Sum purchase by Month]([images/Chart-1-06.jpg](https://github.com/RawanAlali/Customer-Purchases-Data-Analysis/blob/main/Images/Chart-1-06.jpg?raw=true))
 
 This bar chart illustrates total purchase amounts from **Month 1 to Month 12**, revealing a distinct seasonal trend across the year:
 * **Highest-Performing Months:** **December (Month 12)** and **May (Month 5)** lead total spending (each surpassing **100,000**), closely followed by **June (Month 6)** (~**100,000**), **November (Month 11)** (~**98,800**).
