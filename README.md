@@ -6,7 +6,7 @@ A comprehensive analytical solution using **Python** to explore customer data, c
 - [Overview](#-overview)
 - [Data Structure & Quality](#-data-structure--quality)
 - [Data Cleaning & Standardization](#-data-cleaning--standardization)
-- [Exploratory Data Analysis (EDA)](#-exploratory-data-analysis-eda)
+- [Exploratory Data Analysis (EDA)](#-exploratory-data-analysis--eda-)
 - [Category & Gender Analysis](#-category--gender-analysis)
 - [PurchaseAmount & Date Analysis](#-PurchaseAmount--Date-Analysis)
 - [Key Metrics & Statistics](#-key-metrics--statistics)
@@ -75,7 +75,7 @@ This line chart tracks cumulative purchase amounts across days **1 through 31** 
 
 This bar chart illustrates total purchase amounts from **Month 1 to Month 12**, revealing a distinct seasonal trend across the year:
 * **Highest-Performing Months:** **December (Month 12)** and **May (Month 5)** lead total spending (each surpassing **100,000**), closely followed by **June (Month 6)** (~**100,000**), **November (Month 11)** (~**98,800**).
-* **Mid-to-Late Summer Dip:** Total purchases decline steadily starting in **July (Month 7)** (~**74,800**) down to an annual low in **September (Month 9)** (~**59,500**), before rebounding in **October (Month 10)** (~**73,000**) and surging in Q4.
+* **Mid-to-Late Summer Dip:** Total purchases decline steadily starting in **July (Month 7)** (~**74,800**) down to an annual low in **September (Month 9)** (~**59,500**), before rebounding in **October (Month 10)** (**73,000**) and surging in Q4.
 
 ## 📦 Key Metrics & Statistics
 Summary statistics for `PurchaseAmount` after preprocessing across **2,100** records:
